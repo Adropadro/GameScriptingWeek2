@@ -1,1 +1,100 @@
-efcvsxd w4w3tedfrg
+Activity 1
+-----------------------
+Initialize variable 
+    string userPhrase = "test"
+
+get user input string phrase
+if user input has a number ask for input again
+
+use function to upper case users phrase
+userPhrase toupper
+
+display userPhrase in upper case
+
+
+Activity 2
+----------------------
+initialize variables
+    float num1 = 0;
+    float num2 = 0;
+
+ask user for num1 and store it
+If user does not input a number ask again.
+
+ask user for num2 and store it
+If user does not input a number ask again.
+
+input the numbers in a function
+add(num1,num2)
+sum = num1 + num2
+return sum
+
+display the sum of the two numbers;
+
+
+Activity 3
+----------------------
+initialize variables
+  float total = 0;
+  int userChoice = 0;
+  float userNum = 0;
+
+loop
+ask user for a number and store it into userNum
+if invalid input ask again for input
+total += userNum
+
+ask userChoice if they want to continue. 1 for Yes. 2 for No.
+if userChoice == 1 for yes, loop back
+else if userChoice == 2 for no, exit
+
+display total
+
+Activity 4
+--------------------
+intialize variables
+    maxNum = 0;
+    randomNum = 0;
+    userChoice = 0;
+
+loop
+ask user for maxNum
+store in maxNum
+if user input is not a number ask again
+if user input is < 0 ask again
+
+randomNum = rand(0,maxNum)
+display randomNum
+
+ask userChoice if they want to continue. 1 for Yes. 2 for No.
+if userChoice does not equal 1 || 2 ask again.
+if userChoice == 1 for yes, loop back
+else if userChoice == 2 for no, exit
+
+exit message;
+
+Activity 5
+--------------------
+intialize variables
+    randomNum = 0;
+    leftCount = 0;
+    rightCount = 0;
+
+loop 10 times
+  randomNum = rand(0,100)
+display random num
+
+if randomNum % 2 = 0
+display "RIGHT"
+rightCount += 1
+
+else 
+display "LEFT"
+leftCount +=1
+
+exit after 10 times
+display count of evens
+display count of odd
+
+end program
+
